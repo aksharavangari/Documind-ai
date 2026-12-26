@@ -8,8 +8,6 @@
 
 Intelligent corpus document assistant with a Streamlit web dashboard, a Tkinter desktop client, and a Typer command-line interface. DocuMind AI connects to the **Indic Corpus Collections API** (`https://api.corpus.swecha.org`) to search, inspect, ingest, and summarize corpus records.
 
-> **Documentation scope:** This README documents the code currently published in this repository. The previous root README contained an unrelated personal profile and has been replaced with project documentation.
-
 ---
 
 ## Overview
